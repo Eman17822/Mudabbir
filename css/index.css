@@ -1,0 +1,1233 @@
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+}
+
+body::selection {
+    background-color: rgb(107, 107, 250);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+body {
+    display: flex;
+}
+
+#aside {
+    width: 20%;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: scroll;
+}
+
+.aside-container {
+    padding: 24px 20px;
+    border: #000 2px 2px 2px;
+}
+
+.aside-logo {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.logo {
+    background-color: blue;
+    color: white;
+    padding: 15px;
+    font-size: 20px;
+    margin-left: 20px;
+    border-radius: 12px;
+}
+
+.aside-title h1 {
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.aside-title p {
+    font-size: 14px;
+    color: oklch(0.446 0.03 256.802);
+}
+
+ul li {
+    list-style: none;
+    padding: 12px 16px;
+    font-size: 18;
+
+}
+
+#main-nav .coler-blue {
+    background-color: rgb(227, 237, 255);
+    border: 1px solid rgb(182, 207, 252);
+    color: blue;
+    border-radius: 10px;
+    width: 90%;
+}
+
+#main-nav ul li {
+    width: 90%;
+    border-radius: 10px;
+    color: rgb(85, 84, 84);
+
+}
+
+#main-nav ul li span {
+    margin-left: 20px;
+
+}
+
+#main-nav ul li:hover {
+    background-color: rgb(224, 244, 245);
+}
+
+.aside-quick h3 {
+    margin: 20px;
+}
+
+.aside-quick button {
+    padding: 10px 16px;
+    display: flex;
+    border: none;
+    margin-bottom: 20px;
+    background-color: transparent;
+}
+
+.aside-quick button div {
+    padding: 15px;
+    margin-left: 20px;
+
+}
+
+.aside-quick button span {
+    padding: 15px;
+    font-size: 14px;
+
+}
+
+.aside-quick button:hover {
+    transform: translate(5px);
+    background-color: rgb(223, 231, 247);
+    border-radius: 10px;
+    width: 90%;
+}
+
+.plane {
+    color: rgb(19, 95, 235);
+    background-color: rgb(203, 218, 245);
+    border-radius: 8px;
+}
+
+.plus {
+    color: green;
+    background-color: rgb(193, 245, 234);
+    border-radius: 8px;
+}
+
+.receipt {
+    color: blueviolet;
+    background-color: rgb(218, 186, 247);
+    border-radius: 8px;
+
+}
+
+.line {
+    color: red;
+    background-color: rgb(247, 205, 205);
+    border-radius: 8px;
+
+}
+
+.main {
+    background-color: rgb(247, 245, 245);
+    width: 80%;
+
+}
+
+.navbar {
+    background: linear-gradient(to right, rgb(241, 233, 233), white, rgb(244, 252, 249));
+    margin: 20px auto;
+    margin-bottom: 35px;
+    border-radius: 20px;
+    padding: 18px;
+    box-shadow: 2px 1px 3px rgba(202, 200, 200, 0.712);
+}
+
+.main {
+    padding: 24px;
+}
+
+.container-header {
+    display: flex;
+}
+
+.right {
+    display: flex;
+    width: 30%;
+}
+
+.online {
+    color: rgb(6, 180, 6);
+    background-color: rgb(227, 245, 227);
+    border: 1px solid rgb(133, 231, 133);
+    margin: auto;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.fa-circle {
+    font-size: 8px;
+}
+
+.void {
+    width: 40%;
+}
+
+.left {
+    width: 30%;
+    margin: auto;
+    display: flex;
+}
+
+.card {
+    display: flex;
+    background-color: white;
+    padding: 3px;
+    margin-right: 10px;
+    border-radius: 13px;
+    border: 1px solid rgb(233, 228, 228);
+}
+
+.images-card img {
+    width: 35px;
+    border: 1px solid rgb(207, 200, 200);
+    border-radius: 8px;
+    margin: 5px;
+}
+
+.card-info {
+    padding: 6px;
+}
+
+.left button {
+    padding: 10px;
+    margin: 9px;
+    border-radius: 10px;
+    border: 1px solid gainsboro;
+}
+
+.num-2 {
+    position: relative;
+}
+
+.num-red {
+    background-color: red;
+    padding: 2px;
+    border-radius: 50%;
+    font-size: 11px;
+    color: white;
+    position: absolute;
+    top: -4px;
+    right: 0;
+}
+
+.num-2:hover {
+    background-color: rgb(231, 226, 226);
+}
+
+.search-1:hover {
+    background-color: rgb(231, 226, 226);
+
+}
+
+.container-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    gap: 15px 15px;
+    direction: ltr;
+    text-align: right;
+    grid-template-areas:
+        "Expense Income alifCurrent"
+        "Expense Income alifCurrent"
+        "RecentTransactions RecentTransactions RecentActivities"
+        "RecentTransactions RecentTransactions RecentActivities"
+        "RecentTransactions RecentTransactions RecentActivities"
+        "RecentTransactions RecentTransactions RecentActivities"
+        "RecentTransactions RecentTransactions RecentActivities"
+        "RecentTransactions RecentTransactions Monthly-invoicing"
+        "RecentTransactions RecentTransactions Monthly-invoicing"
+        "RecentTransactions RecentTransactions Monthly-invoicing"
+        "RecentTransactions RecentTransactions Monthly-invoicing"
+        "RecentTransactions RecentTransactions Monthly-invoicing"
+        "PaymentMethods IncomevsExpenses BudgetOverview"
+        "PaymentMethods IncomevsExpenses BudgetOverview"
+        "PaymentMethods IncomevsExpenses BudgetOverview"
+        "PaymentMethods AccountSummary BudgetOverview"
+        "PaymentMethods AccountSummary BudgetOverview"
+        "PaymentMethods AccountSummary BudgetOverview"
+        "PaymentMethods AccountSummary BudgetOverview"
+        "PaymentMethods AccountSummary BudgetOverview"
+        ". . BudgetOverview"
+        ". . BudgetOverview";
+}
+
+.alifCurrent {
+    grid-area: alifCurrent;
+}
+
+.Income {
+    grid-area: Income;
+}
+
+.Expense {
+    grid-area: Expense;
+}
+
+.RecentActivities {
+    grid-area: RecentActivities;
+}
+
+.Monthly-invoicing {
+    grid-area: Monthly-invoicing;
+}
+
+.RecentTransactions {
+    grid-area: RecentTransactions;
+}
+
+.BudgetOverview {
+    grid-area: BudgetOverview;
+}
+
+.IncomevsExpenses {
+    grid-area: IncomevsExpenses;
+}
+
+.AccountSummary {
+    grid-area: AccountSummary;
+}
+
+.PaymentMethods {
+    grid-area: PaymentMethods;
+}
+
+
+.maine {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 20px;
+    width: 80%;
+}
+
+/* ================== */
+
+.alifCurrent {
+    border: solid 1px rgb(202, 201, 201);
+    box-shadow: rgb(202, 201, 201) 1px 1px 1px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    padding: 32px;
+
+}
+
+.Income {
+    border: solid 1px rgb(202, 201, 201);
+    box-shadow: rgb(202, 201, 201) 1px 1px 1px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    padding: 32px;
+}
+
+.Expense {
+    border: solid 1px rgb(202, 201, 201);
+    box-shadow: rgb(202, 201, 201) 1px 1px 1px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    padding: 32px;
+
+}
+
+.large {
+    direction: rtl;
+    font-size: 37px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.green {
+    color: green;
+}
+
+.red {
+    color: red;
+}
+
+/* =================== */
+
+.RecentTransactions {
+    border: solid 1px rgb(202, 201, 201);
+    box-shadow: rgb(202, 201, 201) 1px 1px 1px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    padding: 32px;
+    position: relative;
+}
+
+.RecentTransactions h3 {
+    margin-bottom: 20px;
+}
+
+.RecentTransactions .span {
+    position: absolute;
+    top: 30px;
+    left: 25px;
+}
+
+table {
+    direction: rtl;
+    margin-top: 30px;
+    width: 100%;
+    height: 95%;
+    font-size: 16px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+table tr td {
+    padding: 17px 9px;
+}
+
+tr {
+    border-bottom: 1px solid grey;
+}
+
+.display-flex {
+    display: flex;
+}
+
+.display-flex .utensils {
+    background-color: rgb(245, 217, 164);
+    color: orangered;
+    padding: 10px;
+    margin-left: 5px;
+    border-radius: 50%;
+
+}
+
+.complet {
+    color: green;
+    background-color: rgb(222, 241, 203);
+    border-radius: 10px;
+    padding: 4px;
+}
+
+.display-flex .shopping {
+    padding: 10px;
+    margin-left: 5px;
+    border-radius: 50%;
+    color: blue;
+    background-color: rgb(220, 220, 243);
+}
+
+.display-flex img {
+    margin-left: 5px;
+    border-radius: 50%;
+    width: 40px;
+
+}
+
+.display-flex .pump {
+    padding: 10px;
+    margin-left: 5px;
+    border-radius: 50%;
+    color: brown;
+    background-color: rgb(247, 226, 226);
+}
+
+.display-flex .film {
+    padding: 10px;
+    margin-left: 5px;
+    border-radius: 50%;
+    color: blueviolet;
+    background-color: rgb(236, 225, 247);
+}
+
+.display-flex .dumbbell {
+    padding: 10px;
+    margin-left: 5px;
+    border-radius: 50%;
+    color: rgb(2, 87, 2);
+    background-color: rgb(231, 248, 231);
+}
+
+.display-flex .cap {
+    padding: 10px;
+    margin-left: 5px;
+    border-radius: 50%;
+    color: green;
+    background-color: rgb(227, 250, 227);
+
+}
+
+.food {
+
+    border-radius: 10px;
+    padding: 4px;
+    background-color: rgb(248, 224, 217);
+    color: rgb(133, 32, 32);
+}
+
+.shop {
+    border-radius: 10px;
+    padding: 4px;
+    background-color: rgb(212, 212, 245);
+    color: blue;
+}
+
+.invoice {
+    border-radius: 10px;
+    padding: 4px;
+    background-color: rgb(226, 203, 247);
+    color: blueviolet;
+}
+
+.transport {
+    border-radius: 10px;
+    padding: 4px;
+    background-color: rgb(248, 224, 217);
+    color: brown;
+}
+
+.recreational {
+    border-radius: 10px;
+    padding: 4px;
+    color: blueviolet;
+    background-color: rgb(236, 225, 247);
+}
+
+.hanged {
+    color: rgb(185, 91, 47);
+    background-color: rgb(248, 248, 207);
+    border-radius: 10px;
+    padding: 4px;
+}
+
+.plus-green {
+    color: green;
+}
+
+
+/* -------------------- */
+.RecentActivities {
+    border: solid 1px rgb(202, 201, 201);
+    box-shadow: rgb(202, 201, 201) 1px 1px 1px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    padding: 32px;
+    font-size: 17px;
+
+}
+
+.RecentActivities h2 {
+    margin-bottom: 15px;
+}
+
+.RecentActivities h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.RecentActivities p {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.creat {
+    background-color: rgb(227, 237, 255);
+    padding: 16px;
+    border-left: 4px solid blue;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    position: relative;
+    display: flex;
+    direction: rtl;
+}
+
+.creat span {
+    color: blue;
+    position: absolute;
+    top: 9px;
+    left: 9px;
+}
+
+.creat .user {
+    padding: 4px;
+    margin-left: 10px;
+    border-radius: 50%;
+    color: blue;
+    width: 13%;
+}
+
+.add {
+    background-color: rgb(214, 248, 229);
+    padding: 10px;
+    border-left: 4px solid green;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    position: relative;
+    display: flex;
+    direction: rtl;
+}
+
+.add span {
+    color: green;
+    position: absolute;
+    top: 9px;
+    left: 9px;
+}
+
+.creditcard {
+    padding: 4px;
+    margin-left: 10px;
+    border-radius: 50%;
+    color: green;
+    width: 13%;
+}
+
+.RecentActivities button {
+    border: none;
+    border-top: 1px solid gray;
+    width: 90%;
+    margin: 10px;
+    background-color: transparent;
+    color: mediumblue;
+    padding: 15px 0 0;
+    font-size: 17px;
+}
+
+/* ----------------------- */
+
+.Monthly-invoicing {
+    border: solid 1px rgb(202, 201, 201);
+    box-shadow: rgb(202, 201, 201) 1px 1px 1px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    padding: 25px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card-monthly {
+    width: 45%;
+    background-color: oklch(0.985 0.002 247.839);
+    border-radius: 10px;
+    margin: 5px;
+    padding: 12px;
+    text-align: center;
+}
+
+.wifi {
+    color: blue;
+    background-color: rgb(234, 234, 250);
+    padding: 8px 12px;
+    border-radius: 7px;
+    width: 40px;
+    margin: auto;
+    text-align: center;
+}
+
+.bolt {
+    color: rgb(221, 164, 6);
+    background-color: rgb(248, 230, 192);
+    padding: 8px 12px;
+    border-radius: 7px;
+    width: 40px;
+    margin: auto;
+    text-align: center;
+}
+
+.phone {
+    color: green;
+    background-color: rgb(210, 247, 201);
+    padding: 8px 12px;
+    border-radius: 7px;
+    width: 40px;
+    margin: auto;
+    text-align: center;
+}
+
+.tv {
+    color: rgb(223, 5, 5);
+    background-color: rgb(250, 218, 213);
+    padding: 8px 12px;
+    border-radius: 7px;
+    width: 40px;
+    margin: auto;
+    text-align: center;
+}
+
+.Monthly {
+    width: 100%;
+    position: relative;
+}
+
+.Monthly span {
+    position: absolute;
+    top: 0;
+    left: 10px;
+}
+
+.Monthly-2 {
+    width: 100%;
+    text-align: center;
+
+}
+
+.Monthly-2 .pound {
+    font-size: 28px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    direction: rtl;
+}
+
+/* ---------------------------- */
+
+.BudgetOverview {
+    border: solid 1px rgb(202, 201, 201);
+    box-shadow: rgb(202, 201, 201) 1px 1px 1px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    padding: 32px;
+    direction: rtl;
+
+}
+
+.Budget-look {
+    position: relative;
+    margin-bottom: 24px;
+}
+
+.look {
+    position: absolute;
+    top: 0px;
+    left: 0;
+}
+
+.Budget-1 {
+    background-color: rgb(233, 233, 245);
+    padding: 16px;
+    margin-bottom: 24;
+    border: 1px solid gray;
+    border-radius: 10px;
+    margin-bottom: 20px;
+
+}
+
+.pound {
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.Budget-left {
+    margin-right: 65%;
+    margin-bottom: 5px;
+}
+
+.Budget-left p {
+    margin-bottom: 5px;
+}
+
+.Budget-space .span-space {
+    margin-left: 28%;
+    margin-top: 10px;
+}
+
+.line-1 {
+    height: 8px;
+    background-color: rgb(214, 211, 211);
+    border-radius: 10px;
+    direction: rtl;
+}
+
+.line-2 {
+    height: 8px;
+    width: 82.5%;
+    background-color: blue;
+    border-radius: 10px;
+    direction: ltr;
+
+}
+
+.Budget-2 {
+    background-color: rgba(238, 239, 241, 0.5);
+    padding: 16px;
+    margin-bottom: 24;
+    border: 1px solid gray;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.Budget-2:hover {
+    box-shadow: 2px 2px 2px rgb(223, 220, 220);
+    background-color: rgb(236, 234, 234);
+    transform: translateY(-1px);
+}
+
+.Budget-film {
+    background-color: rgb(252, 226, 178);
+    color: orangered;
+    padding: 5px;
+    border-radius: 10px;
+    font-size: 19px;
+    width: 15%;
+    margin-left: 5px;
+
+}
+
+.Budget-strong {
+    font-size: 20px;
+}
+
+.line-orange {
+    height: 8px;
+    width: 50%;
+    background-color: rgb(224, 64, 6);
+    border-radius: 10px;
+    direction: ltr;
+}
+
+.Budget-3 {
+    background-color: rgba(238, 239, 241, 0.5);
+    padding: 16px;
+    margin-bottom: 24;
+    border: 1px solid gray;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.Budget-3:hover {
+    box-shadow: 2px 2px 2px rgb(223, 220, 220);
+    background-color: rgb(236, 234, 234);
+    transform: translateY(-1px);
+}
+
+
+.Budget-receipt {
+    color: brown;
+    background-color: rgb(253, 211, 220);
+    padding: 5px;
+    border-radius: 10px;
+    font-size: 19px;
+    width: 15%;
+    margin-left: 5px;
+
+}
+
+.line-red {
+    height: 8px;
+    width: 100%;
+    background-color: red;
+    border-radius: 10px;
+    direction: ltr;
+
+}
+
+.Budget-4 {
+    background-color: rgba(238, 239, 241, 0.5);
+    padding: 16px;
+    margin-bottom: 24;
+    border: 1px solid gray;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.Budget-4:hover {
+    box-shadow: 2px 2px 2px rgb(223, 220, 220);
+    background-color: rgb(236, 234, 234);
+    transform: translateY(-1px);
+}
+
+.Budget-heart {
+    padding: 5px;
+    border-radius: 10px;
+    font-size: 19px;
+    width: 15%;
+    margin-left: 5px;
+    color: rgb(243, 37, 174);
+    background-color: rgb(245, 199, 245);
+}
+
+.line-pink {
+    height: 8px;
+    width: 80%;
+    background-color: rgb(243, 37, 174);
+    border-radius: 10px;
+    direction: ltr;
+
+}
+
+.Budget-5 {
+    background-color: rgba(238, 239, 241, 0.5);
+    padding: 16px;
+    margin-bottom: 24;
+    border: 1px solid gray;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.Budget-5:hover {
+    box-shadow: 2px 2px 2px rgb(223, 220, 220);
+    background-color: rgb(236, 234, 234);
+    transform: translateY(-1px);
+}
+
+.Budget-car {
+    padding: 5px;
+    border-radius: 10px;
+    font-size: 19px;
+    width: 15%;
+    margin-left: 5px;
+    color: green;
+    background-color: rgb(217, 248, 217);
+}
+
+.line-green {
+    height: 8px;
+    width: 86%;
+    background-color: green;
+    border-radius: 10px;
+    direction: ltr;
+}
+
+/* ----------------------------------- */
+
+.IncomevsExpenses {
+    border: solid 1px rgb(202, 201, 201);
+    box-shadow: rgb(202, 201, 201) 1px 1px 1px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    padding: 32px;
+
+}
+
+.incomevs {
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.incomevs span {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.square {
+    width: 40%;
+    display: flex;
+    direction: rtl;
+    margin-bottom: 15px;
+}
+
+.square-green {
+    width: 13px;
+    height: 13px;
+    background-color: green;
+    margin-left: 5px;
+}
+
+.square-red {
+    width: 13px;
+    height: 13px;
+    background-color: red;
+    margin-left: 5px;
+
+}
+
+.week {
+    display: flex;
+    margin-left: 20px;
+    transform: rotate(180deg);
+}
+
+.expenses {
+    display: flex;
+}
+
+.income-green {
+    width: 18px;
+    height: 100px;
+    background-color: green;
+    border-radius: 5px;
+    margin: 2px;
+}
+
+.income-red {
+    width: 18px;
+    height: 50px;
+    background-color: rgb(226, 6, 6);
+    border-radius: 5px;
+    margin: 2px;
+}
+
+.weeks span {
+    margin-right: 11px;
+    font-size: 14px;
+}
+
+
+/* ---------------------------------- */
+
+.AccountSummary {
+    border: solid 1px rgb(202, 201, 201);
+    box-shadow: rgb(202, 201, 201) 1px 1px 1px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    padding: 32px;
+}
+
+.account-card {
+    background-color: rgb(247, 247, 250);
+    padding: 18px;
+    border: 1px solid gainsboro;
+    margin: 19px auto;
+    direction: rtl;
+    border-radius: 10px;
+    width: 100%;
+}
+
+.account-title {
+    position: relative;
+
+}
+
+.account-title span {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.account-columns {
+
+    padding: 5px;
+    border-radius: 10px;
+    font-size: 19px;
+    width: 15%;
+    margin-left: 5px;
+    color: blue;
+}
+
+.account-bank {
+    padding: 5px;
+    border-radius: 10px;
+    font-size: 19px;
+    width: 15%;
+    margin-left: 5px;
+    color: green;
+}
+
+.account-credit {
+    padding: 5px;
+    border-radius: 10px;
+    font-size: 19px;
+    width: 15%;
+    margin-left: 5px;
+    color: blueviolet;
+}
+
+.bank {
+    font-size: 12px;
+    color: rgb(66, 66, 66);
+}
+
+.strong {
+    font-size: 18px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+.strong1 {
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-right: 10px;
+}
+
+/* ---------------------------- */
+
+.PaymentMethods {
+    border: solid 1px rgb(202, 201, 201);
+    box-shadow: rgb(202, 201, 201) 1px 1px 1px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    padding: 32px;
+
+}
+
+.PaymentMethods-title {
+    position: relative;
+}
+
+.PaymentMethods-title span {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+
+
+/* ------------------------------ */
+.scene {
+    width: 300px;
+    height: 185px;
+    margin: 20px auto;
+    /* perspective: 600px; */
+    position: relative;
+}
+
+.primer {
+    position: absolute;
+    padding: 5px;
+    background-color: #cecbcb71;
+    margin: 5px;
+    border-radius: 10px;
+    top: 0;
+    left: 0;
+    z-index: 2;
+}
+
+.fa-cc-visa {
+    font-size: 35px;
+    position: absolute;
+    top: 28px;
+    left: 8px;
+}
+
+.inline {
+    font-size: 30px;
+    margin-top: 60px;
+    direction: rtl;
+}
+
+.left-right {
+    display: flex;
+    font-size: 15px;
+    margin: 20px auto;
+    direction: rtl;
+}
+
+.credit-left {
+    margin-left: 50px;
+}
+
+.credit-right {
+    margin-right: 60px;
+}
+
+.card-void {
+    padding: 8px 15px;
+    background-color: rgb(192, 190, 190);
+    border: 8px solid rgb(228, 222, 222);
+    border-radius: 7px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+
+.card-void2 {
+
+    width: 95%;
+    background-color: rgb(192, 190, 190);
+    border: 8px solid rgb(228, 222, 222);
+    border-radius: 7px;
+    position: absolute;
+    top: 10px;
+    margin: auto;
+    direction: ltr;
+    color: #000;
+}
+
+.card-vo {
+    background-color: #fff;
+    border: 5px solid rgba(128, 128, 128, 0.363);
+    position: absolute;
+    left: 5px;
+    bottom: 10px;
+    color: #000;
+}
+
+.cvv {
+    position: absolute;
+    left: 25px;
+    bottom: 45px;
+}
+
+.card-creditcard {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.8s;
+}
+
+
+
+.fa-cc-mastercard {
+    font-size: 35px;
+    position: absolute;
+    top: 10px;
+    left: 8px;
+}
+
+.fa-paypal {
+    font-size: 35px;
+    position: absolute;
+    top: 10px;
+    left: 8px;
+}
+
+
+.card-creditcard:hover {
+    transform: rotateY(180deg);
+}
+
+.face {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: #fff;
+    border-radius: 8px;
+}
+
+.front {
+    background: rgb(3, 3, 202);
+}
+
+.back {
+    background: rgba(0, 1, 22, 0.966);
+    transform: rotateY(180deg);
+}
+
+.front-2 {
+    background: oklch(0.514 0.222 16.935);
+}
+
+.front-3 {
+    background: oklch(0.424 0.199 265.638);
+}
